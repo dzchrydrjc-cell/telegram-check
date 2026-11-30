@@ -10,7 +10,8 @@
     const app = window.Telegram?.WebApp;
     app?.ready();
     const n = app?.initData?.length ?? 0;
-    document.getElementById('result').textContent = app ? `initData: ${n ? 'есть' : 'пусто'}; длина: ${n}` : 'Telegram SDK 
-  недоступен';
+    document.getElementById('result').textContent = app
+        ? `initData: ${n ? 'есть' : 'пусто'}; длина: ${n}`
+        : 'Telegram SDK недоступен';
   </script>
   </html>
